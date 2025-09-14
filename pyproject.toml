@@ -1,0 +1,19 @@
+[project]
+name = "features-detect"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "helenvr"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "django (>=5.2.6,<6.0.0)",
+    "numpy (>=2.0.0,<2.3.0)",
+    "opencv-python (==4.12.0.88)",
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
